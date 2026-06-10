@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <rect width="32" height="32" rx="8" fill="#06060b"/>
+  <text x="6" y="23" font-family="system-ui,sans-serif" font-size="16" font-weight="800" fill="#00e5c0">NK</text>
+  <circle cx="26" cy="8" r="3" fill="#c9a227"/>
+</svg>
