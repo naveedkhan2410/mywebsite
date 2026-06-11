@@ -1,6 +1,3 @@
-"use client";
-
-import { motion } from "framer-motion";
 import { profile } from "@/data/profile";
 import SectionHeader from "./SectionHeader";
 import { Award, Cloud, Cpu, GitBranch, Globe, Layers } from "lucide-react";
@@ -21,12 +18,8 @@ export default function Expertise() {
           {profile.skills.map((skill, index) => {
             const Icon = skillIcons[index % skillIcons.length];
             return (
-              <motion.div
+              <div
                 key={skill}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.4, delay: index * 0.05 }}
                 className="group rounded-xl border border-border bg-ink-card p-5 transition-all hover:border-border-accent hover:bg-ink-elevated"
               >
                 <Icon
@@ -34,18 +27,12 @@ export default function Expertise() {
                   className="mb-3 text-accent transition-transform group-hover:scale-110"
                 />
                 <p className="text-sm font-medium text-white">{skill}</p>
-              </motion.div>
+              </div>
             );
           })}
         </div>
 
-        <motion.div
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="border-gradient glow-gold rounded-2xl bg-ink-card p-8 md:p-10"
-        >
+        <div className="border-gradient glow-gold rounded-2xl bg-ink-card p-8 md:p-10">
           <h3 className="mb-6 font-display text-sm font-semibold uppercase tracking-wider text-gold">
             Certifications
           </h3>
@@ -64,7 +51,7 @@ export default function Expertise() {
               </div>
             ))}
           </div>
-        </motion.div>
+        </div>
 
         <div className="mt-12 flex flex-wrap justify-center gap-3">
           {[

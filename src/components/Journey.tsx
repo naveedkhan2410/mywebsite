@@ -1,6 +1,3 @@
-"use client";
-
-import { motion } from "framer-motion";
 import { profile } from "@/data/profile";
 import SectionHeader from "./SectionHeader";
 import { Briefcase } from "lucide-react";
@@ -22,15 +19,8 @@ export default function Journey() {
           <div className="absolute left-8 top-0 hidden h-full w-px bg-gradient-to-b from-accent/40 via-border to-transparent md:block" />
 
           <div className="space-y-8">
-            {profile.experience.map((job, index) => (
-              <motion.article
-                key={job.company}
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-60px" }}
-                transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="relative md:pl-20"
-              >
+            {profile.experience.map((job) => (
+              <article key={job.company} className="relative md:pl-20">
                 <div className="absolute left-6 top-8 hidden h-4 w-4 rounded-full border-2 border-accent bg-ink md:block">
                   <div className="absolute inset-1 rounded-full bg-accent" />
                 </div>
@@ -79,7 +69,7 @@ export default function Journey() {
                     </p>
                   </div>
                 </div>
-              </motion.article>
+              </article>
             ))}
           </div>
         </div>

@@ -1,6 +1,3 @@
-"use client";
-
-import { motion } from "framer-motion";
 import { profile } from "@/data/profile";
 import SectionHeader from "./SectionHeader";
 import { Linkedin, Mail, MapPin } from "lucide-react";
@@ -15,13 +12,7 @@ export default function Contact() {
           description="Open to leadership roles and consulting engagements across the GCC."
         />
 
-        <motion.div
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="border-gradient glow-accent mx-auto max-w-3xl rounded-2xl bg-ink-card p-8 text-center md:p-12"
-        >
+        <div className="border-gradient glow-accent mx-auto max-w-3xl rounded-2xl bg-ink-card p-8 text-center md:p-12">
           <p className="font-display text-2xl font-bold text-white md:text-3xl">
             Ready to drive your next transformation?
           </p>
@@ -53,7 +44,7 @@ export default function Contact() {
             <MapPin size={14} />
             {profile.location}
           </p>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

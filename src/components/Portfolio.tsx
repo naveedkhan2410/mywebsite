@@ -1,6 +1,3 @@
-"use client";
-
-import { motion } from "framer-motion";
 import { profile } from "@/data/profile";
 import SectionHeader from "./SectionHeader";
 import { ArrowUpRight, Lock } from "lucide-react";
@@ -17,13 +14,9 @@ export default function Portfolio() {
         />
 
         <div className="grid gap-6 md:grid-cols-3">
-          {profile.portfolio.map((item, index) => (
-            <motion.div
+          {profile.portfolio.map((item) => (
+            <div
               key={item.title}
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: index * 0.1 }}
               className="group relative overflow-hidden rounded-2xl border border-border bg-ink-card"
             >
               <div className="absolute inset-0 bg-gradient-to-br from-accent/5 to-gold/5 opacity-0 transition-opacity group-hover:opacity-100" />
@@ -52,21 +45,16 @@ export default function Portfolio() {
                   Portfolio link will be available here
                 </p>
               </div>
-            </motion.div>
+            </div>
           ))}
         </div>
 
-        <motion.p
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
-          className="mt-12 text-center text-sm text-slate-dim"
-        >
+        <p className="mt-12 text-center text-sm text-slate-dim">
           Interested in detailed case studies?{" "}
           <a href="#contact" className="text-accent underline-offset-4 hover:underline">
             Reach out directly
           </a>
-        </motion.p>
+        </p>
       </div>
     </section>
   );

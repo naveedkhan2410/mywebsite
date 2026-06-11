@@ -1,0 +1,22 @@
+Run it yourself
+cd d:\Projects\site
+npm install
+npm run dev
+Then open http://localhost:3000 (or the next available port).
+
+Note: Node.js isn’t on your system PATH. The site was built using Node at C:\Users\naveed.khan\Downloads\node-v24.15.0-win-x64\. Add that folder to PATH, or install Node.js LTS, for npm to work from any terminal.
+
+Project structure
+src/
+├── app/          → layout, page, styles, favicon
+├── components/   → Navigation, Hero, About, Journey, Expertise, Portfolio, Contact
+└── data/profile.ts  → All content (easy to update)
+To add portfolio links later, edit the portfolio array in src/data/profile.ts and change status from "coming-soon" to active URLs.
+
+The site is ready for you to review.
+
+The first dev server process stopped (likely when the build cache was cleared and it was restarted). A fresh server is running and serving the site successfully.
+
+Open: http://localhost:3001
+
+Port 3000 is still occupied by another process, so Next.js picked 3001. The homepage compiled and returned 200 responses.

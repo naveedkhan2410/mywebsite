@@ -1,6 +1,3 @@
-"use client";
-
-import { motion } from "framer-motion";
 import { ArrowDown, MapPin, Linkedin, Mail } from "lucide-react";
 import { profile } from "@/data/profile";
 
@@ -12,11 +9,7 @@ export default function Hero() {
       <div className="absolute bottom-1/4 -right-32 h-96 w-96 rounded-full bg-gold/5 blur-[120px]" />
 
       <div className="relative mx-auto max-w-6xl px-6 pt-32 pb-20">
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-        >
+        <div className="animate-fade-in">
           <div className="mb-6 flex flex-wrap items-center gap-4">
             <span className="inline-flex items-center gap-2 rounded-full border border-border bg-ink-card/60 px-4 py-1.5 text-xs font-medium text-slate-muted backdrop-blur-sm">
               <span className="h-1.5 w-1.5 rounded-full bg-accent animate-pulse-glow" />
@@ -88,17 +81,12 @@ export default function Hero() {
               </div>
             ))}
           </div>
-        </motion.div>
+        </div>
       </div>
 
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 1.2, duration: 1 }}
-        className="absolute bottom-8 left-1/2 -translate-x-1/2"
-      >
+      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-fade-in" style={{ animationDelay: "0.8s" }}>
         <div className="h-10 w-px bg-gradient-to-b from-accent/50 to-transparent" />
-      </motion.div>
+      </div>
     </section>
   );
 }
